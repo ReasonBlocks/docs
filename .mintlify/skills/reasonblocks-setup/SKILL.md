@@ -199,7 +199,7 @@ category, HTTP status and dispatch ID. A caught `DispatchError` exposes
 These fields omit credentials and request/response bodies. Reconcile unknown
 outcomes before retrying: never automatically replay through AWS or create a new
 dispatch ID after an error. See
-[Dispatch diagnostics](https://docs.reasonblocks.com/api-reference/reasonblocks.md#dispatch-diagnostics-131).
+[Dispatch diagnostics](https://docs.reasonblocks.com/api-reference/reasonblocks.md#dispatch-diagnostics-1-3-1).
 
 Ordinary email addresses, including login tool arguments and results, follow the
 source privacy policy rather than being classified as credentials. Passwords,
