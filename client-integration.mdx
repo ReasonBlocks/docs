@@ -139,7 +139,7 @@ In `1.3.1`, `DispatchError` exposes a safe error category, HTTP status when avai
 and dispatch ID. `rb.diagnostics()["last_dispatch"]` adds the latest dispatch's
 timing and outcome. These help distinguish authentication, timeout and other
 failures without exposing request or response content. See
-[Dispatch diagnostics](/api-reference/reasonblocks#dispatch-diagnostics-131).
+[Dispatch diagnostics](/api-reference/reasonblocks#dispatch-diagnostics-1-3-1).
 An unknown outcome requires reconciliation; do not catch the error and replay
 the call through AWS or generate a new dispatch ID automatically.
 
